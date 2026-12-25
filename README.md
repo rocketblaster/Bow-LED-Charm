@@ -1,6 +1,6 @@
 # Bow-LED-Charm
 
-A christmas themd ornanment pcb that has a case. A very large one to be honest. PCB is aprox 80x80mm and less than that. This was really hard seriously but I did something at least. It features SMD parts because it's small and cost ~$30 dollars. Check bom in root for details.
+A christmas themed ornament pcb that has a case. There's LEDs on one side and meant to be used as a cool ornament keychain. PCB is aprox 80x80mm and less than that. This was really hard seriously but I did something at least. It features SMD parts because it's small and cost ~$30 dollars.
 
 ## Schematic
 <img width="891" height="517" alt="Screenshot 2026-12-24 at 6 17 00 PM" src="https://github.com/user-attachments/assets/f6e0c1d6-ecf2-4724-8b0b-bb1638269fa4" />
