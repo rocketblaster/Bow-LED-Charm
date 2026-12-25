@@ -15,3 +15,7 @@ A christmas themd ornanment pcb that has a case. A very large one to be honest. 
 ## Assembly instructions
 
 print out the case seperately like sandwich. You can solder on the component first before doing so. Once soldering is done feel free to glue the halves together and leave the pcb in there to be locked up forever. Send power using jump wires. Attach a string to hang onto your tree or whatever. It's really big for it's case. Kinda chonky i think.
+
+## Demo for 3d
+
+[Onshape link](https://cad.onshape.com/documents/d4ff72cd1de71f7622556362/w/678978387b42466db235abdd/e/df2fefc56c13bc6c23509825?renderMode=0&uiState=6b2dd395bac126570e5d851c)
