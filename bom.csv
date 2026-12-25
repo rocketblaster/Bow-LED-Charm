@@ -1,0 +1,11 @@
+Name,Quantity (MOQ),Unit Price,Total Price,Link
+PCB,5,N/A,$2.00,https://cart.jlcpcb.com/quote?spm=Jlcpcb.Homepage.1006&spm=Jlcpcb.Homepage.1006
+1uF,20,$0.02,$0.32,https://www.lcsc.com/product-detail/C5199872.html
+10nF,100,$0.00,$0.33,https://www.lcsc.com/product-detail/C100042.html
+LED,100,$0.01,$0.79,https://www.lcsc.com/product-detail/C19171391.html
+1k,100,$0.00,$0.18,https://www.lcsc.com/product-detail/C22548.html
+470,100,$0.00,$0.24,https://www.lcsc.com/product-detail/C114669.html
+50k,5,$2.67,$13.34,https://www.lcsc.com/product-detail/C3250061.html
+NE555,5,$0.42,$2.10,https://www.digikey.com/en/products/detail/texas-instruments/NE555DR/372491
+CD4017,5,$0.78,$3.90,https://www.digikey.com/en/products/detail/texas-instruments/CD4017BM96/1690809
+,,Total price,$23.20,
